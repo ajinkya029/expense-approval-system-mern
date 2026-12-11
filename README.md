@@ -193,7 +193,7 @@ Make sure you have installed:
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/expense-approval-system.git
+git clone https://github.com/ajinkya029/expense-approval-system-mern.git
 
 cd expense-approval-system-mern
 ```
